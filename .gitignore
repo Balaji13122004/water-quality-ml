@@ -1,0 +1,6 @@
+data/
+artifacts/
+__pycache__/
+*.joblib
+kaggle.json
+.env
